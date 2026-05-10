@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ورقة عمل إبداعية – الضوء والعين | الصف السابع</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #f5c842;
+    --deep-blue: #0d2b55;
+    --sky: #2196F3;
+    --light-sky: #e3f2fd;
+    --teal: #00bcd4;
+    --orange: #ff6d00;
+    --soft-green: #43a047;
+    --lavender: #9c27b0;
+    --white: #ffffff;
+    --bg: #f0f6ff;
+    --card: #ffffff;
+    --text: #1a1a2e;
+    --muted: #546e7a;
+    --radius: 18px;
+    --shadow: 0 8px 32px rgba(13,43,85,0.13);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Cairo', 'Tajawal', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    direction: rtl;
+  }
+
+  /* ===== HERO HEADER ===== */
+  .page-header {
+    background: linear-gradient(135deg, #0d2b55 0%, #1565c0 50%, #0288d1 100%);
+    color: white;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .header-rays {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: repeating-conic-gradient(from 0deg at 110% 50%, rgba(245,200,66,0.07) 0deg, transparent 18deg);
+    pointer-events: none;
+  }
+  .header-inner {
+    position: relative; z-index: 1;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 32px 24px 24px;
+    gap: 12px;
+  }
+  .school-logo { width: 90px; height: 90px; border-radius: 50%; border: 4px solid var(--gold); box-shadow: 0 0 32px rgba(245,200,66,0.45); object-fit: cover; background: #fff; }
+  .header-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(245,200,66,0.18); border: 1.5px solid var(--gold);
+    border-radius: 30px; padding: 5px 18px; font-size: 0.85rem; color: var(--gold); font-weight: 700;
+  }
+  .header-title { font-size: 2.1rem; font-weight: 900; text-align: center; line-height: 1.25; }
+  .header-title span { color: var(--gold); }
+  .header-subtitle { font-size: 1.05rem; opacity: 0.88; text-align: center; }
+  .header-meta {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 4px;
+  }
+  .meta-chip {
+    background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.28);
+    border-radius: 20px; padding: 4px 14px; font-size: 0.83rem; display: flex; align-items: center; gap: 5px;
+  }
+  .meta-chip .icon { font-size: 1rem; }
+  .wave-bottom { display:block; width:100%; margin-bottom:-2px; }
+
+  /* ===== MAIN CONTENT ===== */
+  .container { max-width: 950px; margin: 0 auto; padding: 24px 16px 48px; }
+
+  /* ===== SECTION CARD ===== */
+  .section-card {
+    background: var(--card); border-radius: var(--radius);
+    box-shadow: var(--shadow); margin-bottom: 28px; overflow: hidden;
+  }
+  .section-head {
+    display: flex; align-items: center; gap: 12px;
+    padding: 16px 22px 14px; border-bottom: 2px solid var(--bg);
+  }
+  .section-icon { font-size: 1.7rem; }
+  .section-title { font-size: 1.22rem; font-weight: 800; }
+  .section-body { padding: 22px; }
+
+  .accent-blue .section-head { background: linear-gradient(90deg,#e3f2fd,#fff); border-right: 5px solid var(--sky); }
+  .accent-gold .section-head { background: linear-gradient(90deg,#fff8e1,#fff); border-right: 5px solid var(--gold); }
+  .accent-teal .section-head { background: linear-gradient(90deg,#e0f7fa,#fff); border-right: 5px solid var(--teal); }
+  .accent-orange .section-head { background: linear-gradient(90deg,#fff3e0,#fff); border-right: 5px solid var(--orange); }
+  .accent-green .section-head { background: linear-gradient(90deg,#e8f5e9,#fff); border-right: 5px solid var(--soft-green); }
+  .accent-purple .section-head { background: linear-gradient(90deg,#f3e5f5,#fff); border-right: 5px solid var(--lavender); }
+
+  /* ===== INFO BOXES ===== */
+  .info-box {
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 14px;
+    display: flex; align-items: flex-start; gap: 12px;
+  }
+  .info-box.blue { background: #e3f2fd; border-right: 4px solid var(--sky); }
+  .info-box.gold { background: #fff8e1; border-right: 4px solid var(--gold); }
+  .info-box.teal { background: #e0f7fa; border-right: 4px solid var(--teal); }
+  .info-box.green { background: #e8f5e9; border-right: 4px solid var(--soft-green); }
+  .info-box.orange { background: #fff3e0; border-right: 4px solid var(--orange); }
+  .info-box.purple { background: #f3e5f5; border-right: 4px solid var(--lavender); }
+  .info-box .ib-icon { font-size: 1.6rem; flex-shrink: 0; margin-top: 2px; }
+  .info-box .ib-text { font-size: 0.97rem; line-height: 1.75; }
+  .info-box .ib-title { font-weight: 800; font-size: 1rem; margin-bottom: 4px; }
+
+  /* ===== SIMULATIONS ===== */
+  .sim-wrap { border-radius: 14px; overflow: hidden; background: #0d2b55; margin: 16px 0; position: relative; }
+  .sim-title { background: rgba(255,255,255,0.08); color:#fff; padding: 10px 18px; font-weight: 700; font-size: 0.97rem; display:flex; align-items:center; gap:8px; }
+  canvas { display: block; }
+
+  /* ===== 3D EYE DIAGRAM ===== */
+  .eye-diagram { width: 100%; max-width: 600px; margin: 0 auto 16px; display:block; }
+
+  /* ===== ACTIVITIES ===== */
+  .activity-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; border-radius: 50%; font-weight: 900;
+    font-size: 1rem; margin-left: 10px; flex-shrink: 0;
+    background: var(--deep-blue); color: #fff;
+  }
+  .activity-block { margin-bottom: 22px; }
+  .activity-label { display: flex; align-items: center; margin-bottom: 10px; font-weight: 700; font-size: 1.05rem; }
+  .bloom-tag { display: inline-block; background: #e3f2fd; color: var(--sky); border-radius: 20px; padding: 2px 12px; font-size: 0.78rem; font-weight: 700; margin-right: 8px; }
+
+  textarea, input[type=text] {
+    width: 100%; border: 2px solid #e0e8f0; border-radius: 10px;
+    padding: 10px 14px; font-family: 'Cairo', Arial, sans-serif;
+    font-size: 0.97rem; resize: vertical; transition: border 0.2s;
+    background: #f8fbff; direction: rtl;
+  }
+  textarea:focus, input[type=text]:focus { outline: none; border-color: var(--sky); background: #fff; }
+
+  .answer-lines { border-bottom: 1.5px dashed #b0bec5; margin: 10px 0; min-height: 36px; }
+
+  /* ===== RUBRIC TABLE ===== */
+  .rubric-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  .rubric-table th { background: var(--deep-blue); color: #fff; padding: 11px 10px; text-align: center; font-weight: 700; }
+  .rubric-table td { padding: 10px; border: 1px solid #e0e8f0; text-align: center; vertical-align: middle; }
+  .rubric-table tr:nth-child(even) td { background: #f0f6ff; }
+  .rubric-table tr:hover td { background: #e3f2fd; }
+  .rubric-table .score-cell { font-weight: 800; color: var(--deep-blue); font-size: 1rem; }
+  .level-4 { background: #e8f5e9 !important; color: #2e7d32; font-weight:700; }
+  .level-3 { background: #e3f2fd !important; color: #1565c0; font-weight:700; }
+  .level-2 { background: #fff8e1 !important; color: #e65100; font-weight:700; }
+  .level-1 { background: #fce4ec !important; color: #c62828; font-weight:700; }
+
+  /* ===== RAINBOW SIM ===== */
+  #rainbowCanvas { cursor: pointer; }
+  .sim-hint { color: rgba(255,255,255,0.7); font-size: 0.8rem; padding: 6px 18px 10px; }
+
+  /* ===== MIRROR SIM ===== */
+  #mirrorCanvas { cursor: crosshair; }
+
+  /* ===== SELF REFLECTION ===== */
+  .reflect-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media(max-width:580px){ .reflect-grid{ grid-template-columns:1fr; } }
+  .reflect-card { border-radius: 12px; padding: 16px; border: 2px solid; }
+  .reflect-card.r1 { border-color: var(--sky); background: #e3f2fd; }
+  .reflect-card.r2 { border-color: var(--soft-green); background: #e8f5e9; }
+  .reflect-card.r3 { border-color: var(--orange); background: #fff3e0; }
+  .reflect-card.r4 { border-color: var(--lavender); background: #f3e5f5; }
+  .reflect-card label { font-weight: 700; font-size: 0.93rem; display:block; margin-bottom:8px; }
+
+  /* ===== STAR RATING ===== */
+  .star-rating { display:flex; gap:8px; margin-top:6px; }
+  .star-rating .star { font-size: 1.7rem; cursor:pointer; color:#ccc; transition:color 0.15s; }
+  .star-rating .star.active { color: var(--gold); }
+
+  /* ===== SUBMIT BTN ===== */
+  .btn-submit {
+    display: block; width: 100%; max-width: 340px; margin: 0 auto;
+    background: linear-gradient(135deg, #0d2b55, #1565c0);
+    color: #fff; border: none; border-radius: 50px;
+    padding: 16px 32px; font-size: 1.15rem; font-weight: 800;
+    cursor: pointer; box-shadow: 0 6px 20px rgba(13,43,85,0.3);
+    transition: transform 0.15s, box-shadow 0.15s;
+    font-family: 'Cairo', Arial, sans-serif;
+  }
+  .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(13,43,85,0.4); }
+
+  .print-note { text-align:center; color: var(--muted); font-size:0.83rem; margin-top:10px; }
+
+  /* ===== SUCCESS MODAL ===== */
+  .modal-overlay { display:none; position:fixed; inset:0; background:rgba(13,43,85,0.5); z-index:1000; align-items:center; justify-content:center; }
+  .modal-overlay.show { display:flex; }
+  .modal-box { background:#fff; border-radius:22px; padding:36px 32px; max-width:400px; width:90%; text-align:center; box-shadow:0 20px 60px rgba(0,0,0,0.25); }
+  .modal-box .modal-icon { font-size: 4rem; margin-bottom:12px; }
+  .modal-box h3 { font-size:1.4rem; font-weight:900; color: var(--deep-blue); margin-bottom:8px; }
+  .modal-box p { color: var(--muted); font-size:0.95rem; margin-bottom:20px; }
+  .modal-box button { background: var(--gold); border:none; border-radius:30px; padding:10px 28px; font-size:1rem; font-weight:700; cursor:pointer; font-family:'Cairo',Arial,sans-serif; color: var(--deep-blue); }
+
+  /* ===== PRISM COLORS ===== */
+  .rainbow-bar {
+    height: 14px; border-radius: 7px; margin: 10px 0;
+    background: linear-gradient(to left, red, orange, yellow, green, blue, indigo, violet);
+  }
+
+  /* ===== EYE PARTS LIST ===== */
+  .eye-parts { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  .eye-part-chip {
+    border-radius: 20px; padding: 5px 14px; font-size:0.85rem; font-weight:700;
+    cursor:pointer; border:2px solid; transition:all 0.2s;
+  }
+
+  /* ===== DRAG & DROP ACTIVITY ===== */
+  .drag-zone { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; min-height:48px; border:2px dashed #b0bec5; border-radius:10px; padding:10px; }
+  .drag-item { background: var(--deep-blue); color:#fff; border-radius:20px; padding:5px 14px; font-size:0.88rem; font-weight:700; cursor:grab; user-select:none; }
+  .drag-item:active { cursor:grabbing; opacity:0.7; }
+  .drop-target { border:2px dashed var(--sky); border-radius:10px; padding:8px 14px; min-width:120px; min-height:40px; display:inline-flex; align-items:center; justify-content:center; font-size:0.85rem; color:var(--muted); background:#f8fbff; }
+  .drop-target.over { background:#e3f2fd; border-color:var(--sky); }
+  .drop-target.correct { background:#e8f5e9; border-color:var(--soft-green); color:var(--soft-green); font-weight:700; }
+  .drop-target.wrong { background:#fce4ec; border-color:#e53935; color:#e53935; }
+
+  /* Responsive */
+  @media(max-width:600px){
+    .header-title { font-size: 1.4rem; }
+    .section-body { padding:14px; }
+    .rubric-table { font-size:0.78rem; }
+  }
+
+  @media print {
+    .no-print { display:none !important; }
+    .section-card { box-shadow:none; border:1px solid #ddd; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="page-header">
+  <div class="header-rays"></div>
+  <div class="header-inner">
+    <img src="https://i.postimg.cc/26jnR4Q1/sml-byt-hspr.png" alt="شعار المدرسة" class="school-logo" onerror="this.style.display='none'">
+    <div class="header-badge"><span class="icon">🏫</span> المدرسة الأساسية</div>
+    <h1 class="header-title">ورقة عمل إبداعية<br><span>الضوء والعين 🌈👁️</span></h1>
+    <p class="header-subtitle">استكشف عالم الضوء والرؤية بطريقة ممتعة وتفاعلية</p>
+    <div class="header-meta">
+      <div class="meta-chip"><span class="icon">👩‍🏫</span> أ. منى مصطفى</div>
+      <div class="meta-chip"><span class="icon">📚</span> الفيزياء | الصف السابع</div>
+      <div class="meta-chip"><span class="icon">🧠</span> مستوى: التطبيق</div>
+      <div class="meta-chip"><span class="icon">⏱️</span> 45 دقيقة</div>
+    </div>
+  </div>
+  <svg class="wave-bottom" viewBox="0 0 1440 48" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,48 C360,0 1080,0 1440,48 L1440,48 L0,48 Z" fill="#f0f6ff"/>
+  </svg>
+</header>
+
+<div class="container">
+
+<!-- ===== INSTRUCTIONS ===== -->
+<div class="section-card accent-gold">
+  <div class="section-head">
+    <span class="section-icon">📋</span>
+    <span class="section-title">تعليمات الطالب</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box gold">
+      <span class="ib-icon">💡</span>
+      <div class="ib-text">
+        <div class="ib-title">اقرأ بعناية قبل البدء!</div>
+        تهدف هذه الورقة إلى مساعدتك على <strong>فهم وتطبيق</strong> مفاهيم الضوء والعين.
+        ستجد شرحاً مبسطاً، ومحاكاة تفاعلية، وأنشطة ممتعة. أجِب على جميع الأسئلة بشكل مستقل وبأسلوبك الخاص.
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:4px;">
+      <div class="info-box blue" style="margin:0;"><span class="ib-icon">✅</span><div class="ib-text">اقرأ الشرح جيداً قبل كل نشاط</div></div>
+      <div class="info-box teal" style="margin:0;"><span class="ib-icon">🖊️</span><div class="ib-text">أجِب بجملٍ كاملة وواضحة</div></div>
+      <div class="info-box green" style="margin:0;"><span class="ib-icon">🎮</span><div class="ib-text">جرِّب المحاكاة التفاعلية بنفسك</div></div>
+      <div class="info-box orange" style="margin:0;"><span class="ib-icon">⏰</span><div class="ib-text">الوقت الكلي: 45 دقيقة</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 1: ما هو الضوء ===== -->
+<div class="section-card accent-blue">
+  <div class="section-head">
+    <span class="section-icon">💡</span>
+    <span class="section-title">أولاً: ما هو الضوء؟</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box blue">
+      <span class="ib-icon">📖</span>
+      <div class="ib-text">
+        <div class="ib-title">الضوء – شرح مبسط</div>
+        الضوء هو طاقة تنتقل على شكل <strong>موجات كهرومغناطيسية</strong> بسرعة هائلة تبلغ
+        <strong>300,000 كيلومتر في الثانية</strong>! يسير الضوء في خطوط مستقيمة، ويمكنه العبور خلال بعض المواد
+        (كالزجاج والماء) وينعكس عن بعضها الآخر (كالمرايا).<br><br>
+        مصادر الضوء نوعان:<br>
+        🔆 <strong>طبيعية:</strong> الشمس، النجوم، البرق<br>
+        🔦 <strong>صناعية:</strong> المصباح، الشمعة، الشاشات
+      </div>
+    </div>
+
+    <!-- SIMULATION: Light Rays -->
+    <div class="sim-wrap no-print">
+      <div class="sim-title">🔦 محاكاة: كيف يسير الضوء؟ — حرِّك المؤشر فوق اللوحة</div>
+      <canvas id="lightCanvas" width="700" height="200" style="width:100%;height:auto;background:#0a1628;"></canvas>
+      <div class="sim-hint">💡 تلميح: الضوء يسير في خطوط مستقيمة من المصدر في كل الاتجاهات</div>
+    </div>
+
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">1</div>
+        <span>أكمل الجملة التالية بكلماتك الخاصة: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <p style="margin-bottom:8px;font-size:0.95rem;">الضوء هو نوع من الطاقة يسير على شكل ...</p>
+      <textarea rows="3" placeholder="اكتب إجابتك هنا..."></textarea>
+    </div>
+
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">2</div>
+        <span>صنِّف المصادر التالية إلى طبيعية أو صناعية: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <div id="classifyActivity" style="margin-top:8px;">
+        <div style="display:flex;gap:14px;flex-wrap:wrap;">
+          <div style="flex:1;min-width:140px;">
+            <div style="font-weight:700;margin-bottom:8px;color:#1565c0;">🌟 طبيعية</div>
+            <div class="drop-target" id="zone-natural" data-zone="natural" style="min-height:80px;width:100%;flex-direction:column;gap:4px;align-items:flex-start;">اسحب هنا</div>
+          </div>
+          <div style="flex:1;min-width:140px;">
+            <div style="font-weight:700;margin-bottom:8px;color:#e65100;">💡 صناعية</div>
+            <div class="drop-target" id="zone-artificial" data-zone="artificial" style="min-height:80px;width:100%;flex-direction:column;gap:4px;align-items:flex-start;">اسحب هنا</div>
+          </div>
+        </div>
+        <div class="drag-zone" id="drag-zone-source" style="margin-top:12px;">
+          <div class="drag-item" draggable="true" data-answer="natural">☀️ الشمس</div>
+          <div class="drag-item" draggable="true" data-answer="artificial">💡 مصباح</div>
+          <div class="drag-item" draggable="true" data-answer="natural">⚡ البرق</div>
+          <div class="drag-item" draggable="true" data-answer="artificial">🕯️ شمعة</div>
+          <div class="drag-item" draggable="true" data-answer="natural">⭐ النجوم</div>
+          <div class="drag-item" draggable="true" data-answer="artificial">📺 شاشة</div>
+        </div>
+        <div id="classify-feedback" style="margin-top:8px;font-weight:700;font-size:0.9rem;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 2: ألوان قوس قزح ===== -->
+<div class="section-card accent-teal">
+  <div class="section-head">
+    <span class="section-icon">🌈</span>
+    <span class="section-title">ثانياً: ألوان قوس قزح</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box teal">
+      <span class="ib-icon">🌈</span>
+      <div class="ib-text">
+        <div class="ib-title">كيف يتكوّن قوس قزح؟</div>
+        الضوء الأبيض الذي نراه ليس لوناً واحداً! بل هو مزيج من <strong>7 ألوان</strong>.
+        عندما يمر الضوء الأبيض خلال <strong>قطرات المطر أو المنشور الزجاجي</strong>، ينكسر وينفصل إلى ألوانه الأصلية.<br>
+        ترتيب الألوان: 🔴 أحمر – 🟠 برتقالي – 🟡 أصفر – 🟢 أخضر – 🔵 أزرق – 🟣 نيلي – بنفسجي
+      </div>
+    </div>
+    <div class="rainbow-bar"></div>
+
+    <!-- SIMULATION: Prism & Rainbow -->
+    <div class="sim-wrap no-print">
+      <div class="sim-title">🔬 محاكاة المنشور – اضغط على اللوحة لتشغيل الضوء</div>
+      <canvas id="rainbowCanvas" width="700" height="240" style="width:100%;height:auto;background:#050d1a;"></canvas>
+      <div class="sim-hint">💡 انقر على اللوحة لمشاهدة انكسار الضوء وتكوّن قوس قزح</div>
+    </div>
+
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">3</div>
+        <span>رتِّب ألوان الطيف من الأطول إلى الأقصر موجة: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <div id="colorOrder" style="margin:10px 0;">
+        <p style="font-size:0.9rem;color:var(--muted);margin-bottom:8px;">اضغط على الألوان بالترتيب الصحيح (من الأحمر إلى البنفسجي):</p>
+        <div id="colorBtns" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+        <div id="colorSelected" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;min-height:36px;border:2px dashed #b0bec5;border-radius:10px;padding:8px;"></div>
+        <div style="display:flex;gap:10px;margin-top:8px;">
+          <button onclick="checkColorOrder()" style="background:var(--teal);color:#fff;border:none;border-radius:20px;padding:7px 18px;font-family:'Cairo',Arial,sans-serif;font-weight:700;cursor:pointer;font-size:0.9rem;">✔ تحقق من الإجابة</button>
+          <button onclick="resetColorOrder()" style="background:#eceff1;color:#546e7a;border:none;border-radius:20px;padding:7px 18px;font-family:'Cairo',Arial,sans-serif;font-weight:700;cursor:pointer;font-size:0.9rem;">↩ إعادة</button>
+        </div>
+        <div id="colorFeedback" style="margin-top:8px;font-weight:700;"></div>
+      </div>
+    </div>
+
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">4</div>
+        <span>لماذا نرى قوس قزح بعد المطر؟ اشرح بكلماتك: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <textarea rows="3" placeholder="اكتب شرحك هنا..."></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 3: المرآة ===== -->
+<div class="section-card accent-orange">
+  <div class="section-head">
+    <span class="section-icon">🪞</span>
+    <span class="section-title">ثالثاً: المرآة وانعكاس الضوء</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box orange">
+      <span class="ib-icon">🪞</span>
+      <div class="ib-text">
+        <div class="ib-title">كيف تعمل المرآة؟</div>
+        عندما يسقط الضوء على سطح أملس لامع (كالمرآة)، <strong>ينعكس</strong> بزاوية تساوي زاوية السقوط.
+        هذا يعني: <em>زاوية السقوط = زاوية الانعكاس</em>.<br><br>
+        أنواع المرايا: 🔲 <strong>مستوية</strong> (تعطي صورة معتدلة بنفس الحجم) |
+        🔵 <strong>مقعرة</strong> (تجمع الضوء – كمرايا المصابيح) |
+        🔴 <strong>محدبة</strong> (تبعثر الضوء – كمرايا السيارات الجانبية)
+      </div>
+    </div>
+
+    <!-- SIMULATION: Mirror Reflection -->
+    <div class="sim-wrap no-print">
+      <div class="sim-title">🪞 محاكاة المرآة المستوية – حرِّك مؤشرك فوق اللوحة لترى الانعكاس</div>
+      <canvas id="mirrorCanvas" width="700" height="220" style="width:100%;height:auto;background:#0a1628;"></canvas>
+      <div class="sim-hint">💡 لاحظ أن زاوية الانعكاس تساوي دائماً زاوية السقوط</div>
+    </div>
+
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">5</div>
+        <span>أين نجد المرايا المحدبة في حياتنا؟ اذكر مثالين وبيِّن الفائدة: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+        <div>
+          <label style="font-weight:700;font-size:0.9rem;display:block;margin-bottom:4px;">المثال الأول:</label>
+          <input type="text" placeholder="مكان استخدام المرآة المحدبة...">
+          <input type="text" placeholder="فائدتها..." style="margin-top:6px;">
+        </div>
+        <div>
+          <label style="font-weight:700;font-size:0.9rem;display:block;margin-bottom:4px;">المثال الثاني:</label>
+          <input type="text" placeholder="مكان استخدام المرآة المحدبة...">
+          <input type="text" placeholder="فائدتها..." style="margin-top:6px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 4: مبنى العين ===== -->
+<div class="section-card accent-green">
+  <div class="section-head">
+    <span class="section-icon">👁️</span>
+    <span class="section-title">رابعاً: مبنى العين وكيفية الرؤية</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box green">
+      <span class="ib-icon">👁️</span>
+      <div class="ib-text">
+        <div class="ib-title">أجزاء العين والوظائف</div>
+        العين هي الجهاز الرائع الذي يلتقط الضوء ويحوّله إلى صورة نراها!
+      </div>
+    </div>
+
+    <!-- SVG 3D-STYLE EYE DIAGRAM -->
+    <svg class="eye-diagram" viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="eyeGrad" cx="45%" cy="40%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="70%" stop-color="#e3f2fd"/>
+          <stop offset="100%" stop-color="#90caf9"/>
+        </radialGradient>
+        <radialGradient id="irisGrad" cx="40%" cy="35%">
+          <stop offset="0%" stop-color="#81c784"/>
+          <stop offset="60%" stop-color="#388e3c"/>
+          <stop offset="100%" stop-color="#1b5e20"/>
+        </radialGradient>
+        <radialGradient id="pupilGrad" cx="35%" cy="35%">
+          <stop offset="0%" stop-color="#333"/>
+          <stop offset="100%" stop-color="#000"/>
+        </radialGradient>
+        <filter id="shadow3d"><feDropShadow dx="3" dy="5" stdDeviation="6" flood-color="#00000033"/></filter>
+        <linearGradient id="retinaGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#f48fb1"/>
+          <stop offset="100%" stop-color="#e91e63"/>
+        </linearGradient>
+      </defs>
+
+      <!-- Sclera (white of eye) - 3D effect -->
+      <ellipse cx="280" cy="170" rx="210" ry="145" fill="url(#eyeGrad)" filter="url(#shadow3d)" stroke="#90caf9" stroke-width="2"/>
+      <!-- Cornea overlay -->
+      <ellipse cx="210" cy="168" rx="95" ry="100" fill="rgba(200,230,255,0.25)" stroke="#64b5f6" stroke-width="1.5"/>
+
+      <!-- Iris -->
+      <circle cx="210" cy="170" r="78" fill="url(#irisGrad)"/>
+      <!-- Iris texture rings -->
+      <circle cx="210" cy="170" r="62" fill="none" stroke="rgba(0,100,0,0.3)" stroke-width="3"/>
+      <circle cx="210" cy="170" r="48" fill="none" stroke="rgba(0,80,0,0.25)" stroke-width="2"/>
+      <!-- Pupil -->
+      <circle cx="210" cy="170" r="34" fill="url(#pupilGrad)"/>
+      <!-- Pupil highlight -->
+      <ellipse cx="198" cy="158" rx="10" ry="7" fill="rgba(255,255,255,0.5)"/>
+
+      <!-- Lens -->
+      <ellipse cx="288" cy="170" rx="28" ry="70" fill="rgba(180,220,255,0.45)" stroke="#42a5f5" stroke-width="2" stroke-dasharray="5,3"/>
+
+      <!-- Retina (back of eye) -->
+      <path d="M 460,80 Q 490,170 460,260" stroke="url(#retinaGrad)" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+      <!-- Optic nerve -->
+      <path d="M 470,170 L 560,170" stroke="#7b1fa2" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="470" cy="170" r="16" fill="#ce93d8" stroke="#7b1fa2" stroke-width="2"/>
+
+      <!-- Vitreous humor -->
+      <ellipse cx="375" cy="170" rx="85" ry="88" fill="rgba(220,240,255,0.15)" stroke="none"/>
+
+      <!-- Light ray entering -->
+      <line x1="20" y1="100" x2="135" y2="170" stroke="#ffd600" stroke-width="2.5" stroke-dasharray="8,4"/>
+      <line x1="20" y1="240" x2="135" y2="170" stroke="#ffd600" stroke-width="2.5" stroke-dasharray="8,4"/>
+      <polygon points="20,100 30,108 25,96" fill="#ffd600"/>
+      <polygon points="20,240 30,232 25,244" fill="#ffd600"/>
+
+      <!-- Image on retina (inverted) -->
+      <text x="450" y="142" font-size="18" fill="#e91e63" transform="rotate(180,450,170)">👤</text>
+
+      <!-- LABELS -->
+      <g font-family="Cairo,Arial" font-size="13" font-weight="700">
+        <!-- Cornea -->
+        <line x1="150" y1="105" x2="105" y2="75" stroke="#1565c0" stroke-width="1.5"/>
+        <rect x="5" y="55" rx="8" width="95" height="26" fill="#e3f2fd"/>
+        <text x="52" y="72" text-anchor="middle" fill="#1565c0">القرنية</text>
+
+        <!-- Iris -->
+        <line x1="190" y1="100" x2="180" y2="60" stroke="#2e7d32" stroke-width="1.5"/>
+        <rect x="155" y="38" rx="8" width="70" height="26" fill="#e8f5e9"/>
+        <text x="190" y="55" text-anchor="middle" fill="#2e7d32">القزحية</text>
+
+        <!-- Pupil -->
+        <line x1="210" y1="136" x2="228" y2="30" stroke="#333" stroke-width="1.5"/>
+        <rect x="202" y="8" rx="8" width="70" height="26" fill="#f5f5f5"/>
+        <text x="237" y="25" text-anchor="middle" fill="#333">الحدقة</text>
+
+        <!-- Lens -->
+        <line x1="294" y1="105" x2="320" y2="60" stroke="#1976d2" stroke-width="1.5"/>
+        <rect x="302" y="38" rx="8" width="70" height="26" fill="#e3f2fd"/>
+        <text x="337" y="55" text-anchor="middle" fill="#1976d2">العدسة</text>
+
+        <!-- Retina -->
+        <line x1="460" y1="130" x2="510" y2="70" stroke="#c62828" stroke-width="1.5"/>
+        <rect x="498" y="48" rx="8" width="75" height="26" fill="#fce4ec"/>
+        <text x="535" y="65" text-anchor="middle" fill="#c62828">الشبكية</text>
+
+        <!-- Optic Nerve -->
+        <line x1="515" y1="180" x2="540" y2="220" stroke="#6a1b9a" stroke-width="1.5"/>
+        <rect x="516" y="218" rx="8" width="80" height="26" fill="#f3e5f5"/>
+        <text x="556" y="235" text-anchor="middle" fill="#6a1b9a">العصب البصري</text>
+
+        <!-- Light label -->
+        <text x="10" y="175" font-size="12" fill="#ffd600" font-weight="700">الضوء</text>
+        <!-- Inverted image -->
+        <text x="430" y="280" font-size="11" fill="#e91e63">صورة مقلوبة</text>
+
+        <!-- Sclera -->
+        <line x1="460" y1="240" x2="510" y2="290" stroke="#546e7a" stroke-width="1.5"/>
+        <rect x="496" y="285" rx="8" width="80" height="26" fill="#eceff1"/>
+        <text x="536" y="302" text-anchor="middle" fill="#546e7a">الصلبة</text>
+      </g>
+    </svg>
+
+    <!-- Eye Parts Interactive Quiz -->
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">6</div>
+        <span>وصِّل كل جزء بوظيفته الصحيحة: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <div id="matchActivity">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px;">
+          <div>
+            <div style="font-weight:800;margin-bottom:8px;color:var(--deep-blue);">🏷️ أجزاء العين</div>
+            <div id="partsCol" style="display:flex;flex-direction:column;gap:8px;"></div>
+          </div>
+          <div>
+            <div style="font-weight:800;margin-bottom:8px;color:var(--deep-blue);">📝 الوظيفة</div>
+            <div id="funcCol" style="display:flex;flex-direction:column;gap:8px;"></div>
+          </div>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:10px;">
+          <button onclick="checkMatching()" style="background:var(--soft-green);color:#fff;border:none;border-radius:20px;padding:7px 18px;font-family:'Cairo',Arial,sans-serif;font-weight:700;cursor:pointer;">✔ تحقق</button>
+          <button onclick="resetMatching()" style="background:#eceff1;color:#546e7a;border:none;border-radius:20px;padding:7px 18px;font-family:'Cairo',Arial,sans-serif;font-weight:700;cursor:pointer;">↩ إعادة</button>
+        </div>
+        <div id="matchFeedback" style="margin-top:8px;font-weight:700;"></div>
+      </div>
+    </div>
+
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">7</div>
+        <span>صِف بكلماتك مسار الضوء من المصدر حتى يصل إلى دماغك: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <textarea rows="4" placeholder="اكتب الخطوات بالترتيب... (المصدر الضوئي ← ...)"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 5: عملية استقبال الصورة ===== -->
+<div class="section-card accent-purple">
+  <div class="section-head">
+    <span class="section-icon">🧠</span>
+    <span class="section-title">خامساً: عملية استقبال الصورة</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box purple">
+      <span class="ib-icon">🧠</span>
+      <div class="ib-text">
+        <div class="ib-title">رحلة الضوء من الجسم إلى الدماغ</div>
+        <strong>1.</strong> الضوء ينعكس عن الجسم المرئي<br>
+        <strong>2.</strong> يدخل من القرنية (الغلاف الشفاف الأمامي)<br>
+        <strong>3.</strong> يمر خلال الحدقة (الفتحة السوداء التي تتحكم في كمية الضوء)<br>
+        <strong>4.</strong> يُكسَّر ويُركَّز بواسطة العدسة<br>
+        <strong>5.</strong> تتكوّن الصورة على الشبكية <em>مقلوبةً ومصغَّرة</em><br>
+        <strong>6.</strong> تتحول إلى إشارات كهربائية ترسلها خلايا الشبكية<br>
+        <strong>7.</strong> تنتقل عبر العصب البصري إلى الدماغ<br>
+        <strong>8.</strong> يعيد الدماغ ترتيب الصورة وتفسيرها فنراها مستقيمة!
+      </div>
+    </div>
+
+    <!-- Visual flow -->
+    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px;margin:14px 0;font-size:0.82rem;font-weight:700;">
+      <div style="background:#e3f2fd;border-radius:20px;padding:5px 10px;color:#1565c0;">الجسم</div>
+      <span style="color:var(--muted);">→</span>
+      <div style="background:#e8f5e9;border-radius:20px;padding:5px 10px;color:#2e7d32;">القرنية</div>
+      <span style="color:var(--muted);">→</span>
+      <div style="background:#fff8e1;border-radius:20px;padding:5px 10px;color:#e65100;">الحدقة</div>
+      <span style="color:var(--muted);">→</span>
+      <div style="background:#f3e5f5;border-radius:20px;padding:5px 10px;color:#6a1b9a;">العدسة</div>
+      <span style="color:var(--muted);">→</span>
+      <div style="background:#fce4ec;border-radius:20px;padding:5px 10px;color:#c62828;">الشبكية</div>
+      <span style="color:var(--muted);">→</span>
+      <div style="background:#ede7f6;border-radius:20px;padding:5px 10px;color:#4527a0;">العصب البصري</div>
+      <span style="color:var(--muted);">→</span>
+      <div style="background:#e0f2f1;border-radius:20px;padding:5px 10px;color:#004d40;">الدماغ 🧠</div>
+    </div>
+
+    <div class="activity-block">
+      <div class="activity-label">
+        <div class="activity-num">8</div>
+        <span>طبِّق ما تعلمته: أجِب على هذه الأسئلة: <span class="bloom-tag">تطبيق</span></span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <p style="font-weight:700;margin-bottom:6px;">أ) لماذا تضيق الحدقة في الضوء الساطع وتتسع في الظلام؟</p>
+          <textarea rows="2" placeholder="إجابتك..."></textarea>
+        </div>
+        <div>
+          <p style="font-weight:700;margin-bottom:6px;">ب) الصورة على الشبكية مقلوبة، فمن يعيد ترتيبها لنراها صحيحة؟</p>
+          <textarea rows="2" placeholder="إجابتك..."></textarea>
+        </div>
+        <div>
+          <p style="font-weight:700;margin-bottom:6px;">ج) ما الفرق بين دور العدسة في العين ودور العدسة في الكاميرا؟</p>
+          <textarea rows="2" placeholder="إجابتك..."></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 6: RUBRIC ===== -->
+<div class="section-card accent-blue">
+  <div class="section-head">
+    <span class="section-icon">📊</span>
+    <span class="section-title">معيار التقييم (الروبريك)</span>
+  </div>
+  <div class="section-body">
+    <div style="overflow-x:auto;">
+      <table class="rubric-table">
+        <thead>
+          <tr>
+            <th>المعيار</th>
+            <th>ممتاز (4)</th>
+            <th>جيد جداً (3)</th>
+            <th>جيد (2)</th>
+            <th>يحتاج تحسين (1)</th>
+            <th>الدرجة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>فهم المفاهيم</strong></td>
+            <td class="level-4">يفهم جميع المفاهيم بدقة تامة ويطبقها بسهولة</td>
+            <td class="level-3">يفهم معظم المفاهيم بشكل صحيح</td>
+            <td class="level-2">يفهم المفاهيم الأساسية مع بعض الأخطاء</td>
+            <td class="level-1">فهم محدود للمفاهيم</td>
+            <td class="score-cell">/ 4</td>
+          </tr>
+          <tr>
+            <td><strong>التطبيق العملي</strong></td>
+            <td class="level-4">يطبق المعرفة بشكل إبداعي في مواقف جديدة</td>
+            <td class="level-3">يطبق المعرفة بشكل صحيح في معظم الأنشطة</td>
+            <td class="level-2">يطبق المعرفة في المواقف المألوفة</td>
+            <td class="level-1">يواجه صعوبة في التطبيق</td>
+            <td class="score-cell">/ 4</td>
+          </tr>
+          <tr>
+            <td><strong>دقة المعلومات العلمية</strong></td>
+            <td class="level-4">جميع المعلومات دقيقة ومفصلة بشكل علمي</td>
+            <td class="level-3">معظم المعلومات دقيقة مع أخطاء بسيطة</td>
+            <td class="level-2">بعض المعلومات دقيقة وبعضها خاطئ</td>
+            <td class="level-1">معلومات غير دقيقة في معظمها</td>
+            <td class="score-cell">/ 4</td>
+          </tr>
+          <tr>
+            <td><strong>الربط بالحياة اليومية</strong></td>
+            <td class="level-4">يربط المفاهيم بأمثلة يومية متعددة وأصيلة</td>
+            <td class="level-3">يربط المفاهيم بأمثلة يومية مناسبة</td>
+            <td class="level-2">يذكر مثالاً أو مثالين من الحياة</td>
+            <td class="level-1">لا يربط المفاهيم بالحياة اليومية</td>
+            <td class="score-cell">/ 4</td>
+          </tr>
+          <tr>
+            <td><strong>وضوح الأفكار وتنظيمها</strong></td>
+            <td class="level-4">أفكار منظمة ومرتبة ومكتوبة بلغة علمية سليمة</td>
+            <td class="level-3">أفكار واضحة مع بعض التشتت</td>
+            <td class="level-2">أفكار مفهومة لكنها غير منظمة تماماً</td>
+            <td class="level-1">أفكار مبعثرة وغير واضحة</td>
+            <td class="score-cell">/ 4</td>
+          </tr>
+          <tr style="background:#f5f5f5;">
+            <td colspan="4" style="text-align:left;font-weight:800;font-size:1.05rem;color:var(--deep-blue);">📌 المجموع الكلي</td>
+            <td colspan="2" class="score-cell" style="font-size:1.15rem;">/ 20</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 7: SELF-REFLECTION ===== -->
+<div class="section-card accent-gold">
+  <div class="section-head">
+    <span class="section-icon">🔍</span>
+    <span class="section-title">التأمل الذاتي – كيف كان أداؤك؟</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box gold">
+      <span class="ib-icon">💬</span>
+      <div class="ib-text">
+        خصِّص دقائق للتأمل في تجربتك التعلمية اليوم. لا توجد إجابات خاطئة هنا!
+      </div>
+    </div>
+    <div class="reflect-grid">
+      <div class="reflect-card r1">
+        <label>⭐ كيف تُقيِّم فهمك لموضوع الضوء والعين اليوم؟</label>
+        <div class="star-rating" id="stars1">
+          <span class="star" onclick="rateStar('stars1',1)">★</span>
+          <span class="star" onclick="rateStar('stars1',2)">★</span>
+          <span class="star" onclick="rateStar('stars1',3)">★</span>
+          <span class="star" onclick="rateStar('stars1',4)">★</span>
+          <span class="star" onclick="rateStar('stars1',5)">★</span>
+        </div>
+      </div>
+      <div class="reflect-card r2">
+        <label>💡 أهم شيء تعلمته اليوم:</label>
+        <textarea rows="3" placeholder="اكتب هنا..."></textarea>
+      </div>
+      <div class="reflect-card r3">
+        <label>❓ شيء ما زلت محتاجاً لفهمه أكثر:</label>
+        <textarea rows="3" placeholder="اكتب هنا..."></textarea>
+      </div>
+      <div class="reflect-card r4">
+        <label>🌈 كيف يمكنك توظيف ما تعلمته في حياتك؟</label>
+        <textarea rows="3" placeholder="اكتب هنا..."></textarea>
+      </div>
+    </div>
+    <div style="margin-top:16px;">
+      <label style="font-weight:700;display:block;margin-bottom:8px;">📝 ملاحظاتي الشخصية أو أسئلة للمعلمة:</label>
+      <textarea rows="3" placeholder="أي سؤال أو ملاحظة تريد إضافتها..."></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- STUDENT INFO BAR -->
+<div class="section-card" style="margin-bottom:28px;margin-top:0;">
+  <div class="section-head" style="background:linear-gradient(90deg,#e8eaf6,#fff);border-right:5px solid #3949ab;">
+    <span class="section-icon">🎓</span>
+    <span class="section-title">بيانات الطالب</span>
+  </div>
+  <div class="section-body" style="padding:18px 22px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;">
+      <div>
+        <label style="font-weight:700;font-size:0.88rem;display:block;margin-bottom:5px;">👤 اسم الطالب:</label>
+        <input type="text" id="studentName" placeholder="الاسم الكامل" oninput="liveCardPreview()">
+      </div>
+      <div>
+        <label style="font-weight:700;font-size:0.88rem;display:block;margin-bottom:5px;">🏫 الشعبة:</label>
+        <input type="text" id="studentClass" placeholder="مثال: أ، ب، ج" oninput="liveCardPreview()">
+      </div>
+      <div>
+        <label style="font-weight:700;font-size:0.88rem;display:block;margin-bottom:5px;">📅 التاريخ:</label>
+        <input type="text" id="dateField" placeholder="التاريخ">
+      </div>
+      <div>
+        <label style="font-weight:700;font-size:0.88rem;display:block;margin-bottom:5px;">🏆 درجة المعلمة:</label>
+        <input type="text" id="teacherScore" placeholder="/ 20" style="font-weight:800;color:var(--deep-blue);" oninput="liveCardPreview()">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ASSESSMENT CARD SECTION ===== -->
+<div class="section-card" style="margin-bottom:28px;">
+  <div class="section-head" style="background:linear-gradient(90deg,#fff8e1,#fff3e0,#fff);border-right:5px solid #ff6d00;">
+    <span class="section-icon">🎴</span>
+    <span class="section-title">بطاقة التقييم الشخصية – قابلة للتحميل</span>
+  </div>
+  <div class="section-body">
+    <div class="info-box gold" style="margin-bottom:16px;">
+      <span class="ib-icon">💡</span>
+      <div class="ib-text">أدخل اسمك ودرجتك في حقول بيانات الطالب أعلاه، ثم اختر رسالة تحفيزية وحمِّل بطاقتك الخاصة!</div>
+    </div>
+
+    <!-- Motivational message selector -->
+    <div style="margin-bottom:16px;">
+      <label style="font-weight:700;font-size:0.95rem;display:block;margin-bottom:10px;">💬 اختر رسالتك التحفيزية:</label>
+      <div id="msgSelector" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+    </div>
+
+    <!-- Card live preview -->
+    <div style="margin-bottom:16px;">
+      <label style="font-weight:700;font-size:0.93rem;display:block;margin-bottom:10px;">👁️ معاينة البطاقة:</label>
+      <div style="border-radius:16px;overflow:hidden;box-shadow:0 8px 32px rgba(13,43,85,0.18);max-width:560px;margin:0 auto;">
+        <canvas id="cardCanvas" width="840" height="520" style="width:100%;height:auto;display:block;"></canvas>
+      </div>
+    </div>
+
+    <!-- Download button -->
+    <div style="text-align:center;margin-top:16px;">
+      <button id="downloadBtn" onclick="downloadCard()" style="
+        background:linear-gradient(135deg,#ff6d00,#ff8f00);
+        color:#fff;border:none;border-radius:50px;
+        padding:14px 36px;font-size:1.08rem;font-weight:800;
+        cursor:pointer;box-shadow:0 6px 20px rgba(255,109,0,0.35);
+        font-family:'Cairo',Arial,sans-serif;transition:transform 0.15s;
+        display:inline-flex;align-items:center;gap:10px;">
+        ⬇️ تحميل البطاقة (PNG)
+      </button>
+      <p style="color:var(--muted);font-size:0.82rem;margin-top:8px;">ستُحفظ البطاقة بجودة عالية على جهازك</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SUBMIT ===== -->
+<div class="no-print" style="text-align:center;margin-top:4px;">
+  <button class="btn-submit" onclick="submitWorksheet()">
+    ✅ إنهاء ورقة العمل
+  </button>
+  <p class="print-note">يمكن طباعة هذه الورقة من قائمة المتصفح → طباعة</p>
+</div>
+
+</div><!-- end container -->
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal-box">
+    <div class="modal-icon">🎉</div>
+    <h3>أحسنت! ورقة العمل مكتملة!</h3>
+    <p>لقد أتممت جميع الأنشطة. يمكنك تحميل بطاقتك الشخصية أو طباعة الورقة وتسليمها للمعلمة أ. منى مصطفى.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:4px;">
+      <button onclick="downloadCard();document.getElementById('successModal').classList.remove('show');" style="background:linear-gradient(135deg,#ff6d00,#ff8f00);color:#fff;border:none;border-radius:30px;padding:10px 22px;font-size:0.95rem;font-weight:700;cursor:pointer;font-family:'Cairo',Arial,sans-serif;">⬇️ تحميل البطاقة</button>
+      <button onclick="document.getElementById('successModal').classList.remove('show');window.print();" style="background:var(--deep-blue);color:#fff;border:none;border-radius:30px;padding:10px 22px;font-size:0.95rem;font-weight:700;cursor:pointer;font-family:'Cairo',Arial,sans-serif;">🖨️ طباعة الورقة</button>
+      <button onclick="document.getElementById('successModal').classList.remove('show')" style="background:#eceff1;color:#546e7a;border:none;border-radius:30px;padding:10px 22px;font-size:0.95rem;font-weight:700;cursor:pointer;font-family:'Cairo',Arial,sans-serif;">✖ إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ============ ROUNDRECT POLYFILL ============
+if(!CanvasRenderingContext2D.prototype.roundRect){
+  CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){
+    if(typeof r==='number') r={tl:r,tr:r,br:r,bl:r};
+    else { r={tl:r[0]||0,tr:r[1]||0,br:r[2]||0,bl:r[3]||0}; }
+    this.beginPath();
+    this.moveTo(x+r.tl,y);
+    this.lineTo(x+w-r.tr,y); this.quadraticCurveTo(x+w,y,x+w,y+r.tr);
+    this.lineTo(x+w,y+h-r.br); this.quadraticCurveTo(x+w,y+h,x+w-r.br,y+h);
+    this.lineTo(x+r.bl,y+h); this.quadraticCurveTo(x,y+h,x,y+h-r.bl);
+    this.lineTo(x,y+r.tl); this.quadraticCurveTo(x,y,x+r.tl,y);
+    this.closePath(); return this;
+  };
+}
+
+// ============ SET DATE ============
+document.getElementById('dateField').value = new Date().toLocaleDateString('ar-SA');
+
+// ============ SIMULATION 1: Light Rays ============
+(function(){
+  const canvas = document.getElementById('lightCanvas');
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let mx = canvas.width/2, my = canvas.height/2;
+  let animFrame;
+  function draw(mouseX, mouseY){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    // background
+    ctx.fillStyle = '#0a1628';
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+
+    const cx = 80, cy = canvas.height/2;
+    // light bulb
+    ctx.beginPath(); ctx.arc(cx,cy,18,0,Math.PI*2);
+    const bulbGrad = ctx.createRadialGradient(cx,cy,2,cx,cy,18);
+    bulbGrad.addColorStop(0,'#fff9c4'); bulbGrad.addColorStop(1,'#ffd600');
+    ctx.fillStyle = bulbGrad; ctx.fill();
+    ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.stroke();
+
+    // glow
+    const glow = ctx.createRadialGradient(cx,cy,10,cx,cy,70);
+    glow.addColorStop(0,'rgba(255,214,0,0.25)'); glow.addColorStop(1,'transparent');
+    ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(cx,cy,70,0,Math.PI*2); ctx.fill();
+
+    // rays toward mouse
+    const numRays = 9;
+    const colors = ['#fff176','#ffe082','#ffd54f','#ffca28','#ffc107','#ffb300','#ffa000','#ff8f00','#fff59d'];
+    for(let i=0;i<numRays;i++){
+      const angle = (i/(numRays-1)) * Math.PI - Math.PI/2;
+      const spread = 1.1;
+      const dx = mouseX - cx, dy = mouseY - cy;
+      const baseAngle = Math.atan2(dy,dx);
+      const rayAngle = baseAngle + (i/(numRays-1)-0.5)*spread;
+      const len = Math.sqrt(dx*dx+dy*dy)*0.85;
+
+      ctx.beginPath();
+      ctx.moveTo(cx + Math.cos(rayAngle)*20, cy + Math.sin(rayAngle)*20);
+      ctx.lineTo(cx + Math.cos(rayAngle)*len, cy + Math.sin(rayAngle)*len);
+      ctx.strokeStyle = colors[i]; ctx.lineWidth = i===4?2.5:1.5;
+      ctx.globalAlpha = i===4?0.95:0.55;
+      ctx.setLineDash([8,5]); ctx.stroke();
+      ctx.setLineDash([]); ctx.globalAlpha=1;
+    }
+    // particle
+    ctx.beginPath(); ctx.arc(mouseX, mouseY, 6,0,Math.PI*2);
+    ctx.fillStyle='rgba(255,230,80,0.85)'; ctx.fill();
+    ctx.font='bold 12px Cairo,Arial'; ctx.fillStyle='#fff'; ctx.textAlign='right';
+    ctx.fillText('← الجسم المضيء يصدر الضوء في كل الاتجاهات', canvas.width-10, 24);
+  }
+  draw(canvas.width*0.7, canvas.height*0.5);
+  canvas.addEventListener('mousemove', e=>{
+    const r = canvas.getBoundingClientRect();
+    const scaleX = canvas.width/r.width;
+    mx = (e.clientX-r.left)*scaleX;
+    my = (e.clientY-r.top)*(canvas.height/r.height);
+    draw(mx,my);
+  });
+  canvas.addEventListener('touchmove', e=>{
+    e.preventDefault();
+    const r = canvas.getBoundingClientRect();
+    mx = (e.touches[0].clientX-r.left)*(canvas.width/r.width);
+    my = (e.touches[0].clientY-r.top)*(canvas.height/r.height);
+    draw(mx,my);
+  },{passive:false});
+})();
+
+// ============ SIMULATION 2: Prism / Rainbow ============
+(function(){
+  const canvas = document.getElementById('rainbowCanvas');
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let active = false, progress = 0, rafId;
+
+  function drawBase(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle='#050d1a'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    // prism
+    ctx.beginPath();
+    ctx.moveTo(280,50); ctx.lineTo(180,190); ctx.lineTo(380,190); ctx.closePath();
+    const prismGrad = ctx.createLinearGradient(230,50,330,190);
+    prismGrad.addColorStop(0,'rgba(180,220,255,0.35)');
+    prismGrad.addColorStop(1,'rgba(100,180,255,0.15)');
+    ctx.fillStyle=prismGrad; ctx.fill();
+    ctx.strokeStyle='rgba(100,200,255,0.7)'; ctx.lineWidth=2; ctx.stroke();
+    ctx.font='bold 13px Cairo,Arial'; ctx.fillStyle='rgba(180,220,255,0.8)'; ctx.textAlign='center';
+    ctx.fillText('منشور زجاجي',280,215);
+    ctx.fillText('اضغط لإضاءة المنشور!',280/2+50,240/2+80);
+  }
+
+  function drawAnim(p){
+    drawBase();
+    // incoming white ray
+    const inLen = p * 80;
+    ctx.beginPath(); ctx.moveTo(60,120); ctx.lineTo(60+inLen, 120+ inLen*0.6);
+    ctx.strokeStyle='#fff'; ctx.lineWidth=3; ctx.stroke();
+    ctx.font='bold 12px Cairo'; ctx.fillStyle='#ccc'; ctx.textAlign='left';
+    ctx.fillText('ضوء أبيض',10,110);
+
+    if(p<0.7) return;
+    const p2 = (p-0.7)/0.3;
+    // spectrum rays
+    const colors = ['#e53935','#fb8c00','#fdd835','#43a047','#1e88e5','#5e35b1','#8e24aa'];
+    const angles = [-0.55,-0.35,-0.15,0,0.18,0.36,0.55];
+    colors.forEach((c,i)=>{
+      const a = angles[i];
+      const baseX = 228, baseY = 155;
+      const ex = baseX + Math.cos(a+0.3)*180*p2;
+      const ey = baseY + Math.sin(a+0.4)*180*p2;
+      ctx.beginPath(); ctx.moveTo(baseX,baseY); ctx.lineTo(ex,ey);
+      ctx.strokeStyle=c; ctx.lineWidth=2.5; ctx.globalAlpha=0.85*p2; ctx.stroke();
+      ctx.globalAlpha=1;
+    });
+    if(p2>0.9){
+      ctx.font='bold 12px Cairo'; ctx.textAlign='right';
+      const names=['أحمر','برتقالي','أصفر','أخضر','أزرق','نيلي','بنفسجي'];
+      colors.forEach((c,i)=>{
+        const a = angles[i];
+        const ex = 228+Math.cos(a+0.3)*190, ey = 155+Math.sin(a+0.4)*190;
+        ctx.fillStyle=c; ctx.fillText(names[i], ex+28, ey+4);
+      });
+    }
+  }
+
+  drawBase();
+  canvas.addEventListener('click',()=>{
+    if(active) return; active=true; progress=0;
+    function step(){
+      progress = Math.min(progress+0.018,1);
+      drawAnim(progress);
+      if(progress<1) rafId=requestAnimationFrame(step);
+      else setTimeout(()=>{active=false;drawBase();},2500);
+    }
+    step();
+  });
+  canvas.addEventListener('touchstart',e=>{e.preventDefault();canvas.click();},{passive:false});
+})();
+
+// ============ SIMULATION 3: Mirror ============
+(function(){
+  const canvas = document.getElementById('mirrorCanvas');
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let mx = canvas.width/2, my=80;
+
+  function draw(px,py){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle='#0a1628'; ctx.fillRect(0,0,canvas.width,canvas.height);
+
+    // mirror surface
+    const midX = canvas.width/2;
+    const grad = ctx.createLinearGradient(midX-8,0,midX+8,0);
+    grad.addColorStop(0,'#64b5f6'); grad.addColorStop(0.5,'#fff'); grad.addColorStop(1,'#64b5f6');
+    ctx.fillStyle=grad; ctx.fillRect(midX-5,20,10,canvas.height-40);
+    ctx.font='bold 12px Cairo'; ctx.fillStyle='rgba(100,180,255,0.8)'; ctx.textAlign='center';
+    ctx.fillText('المرآة المستوية',midX,15);
+
+    // normal line
+    ctx.setLineDash([5,5]); ctx.strokeStyle='rgba(255,255,255,0.2)'; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(midX,0); ctx.lineTo(midX,canvas.height); ctx.stroke();
+    ctx.setLineDash([]);
+
+    // incident ray
+    ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(midX, canvas.height/2);
+    ctx.strokeStyle='#ffd600'; ctx.lineWidth=2.5; ctx.stroke();
+    // arrowhead on incident
+    const ang1 = Math.atan2(canvas.height/2-py, midX-px);
+    ctx.beginPath(); ctx.moveTo(midX,canvas.height/2);
+    ctx.lineTo(midX-16*Math.cos(ang1-0.35),canvas.height/2-16*Math.sin(ang1-0.35));
+    ctx.lineTo(midX-16*Math.cos(ang1+0.35),canvas.height/2-16*Math.sin(ang1+0.35));
+    ctx.closePath(); ctx.fillStyle='#ffd600'; ctx.fill();
+
+    // reflected ray (symmetric)
+    const reflX = 2*midX - px;
+    ctx.beginPath(); ctx.moveTo(midX,canvas.height/2); ctx.lineTo(reflX,py);
+    ctx.strokeStyle='#69f0ae'; ctx.lineWidth=2.5; ctx.stroke();
+    const ang2 = Math.atan2(py-canvas.height/2, reflX-midX);
+    ctx.beginPath(); ctx.moveTo(reflX,py);
+    ctx.lineTo(reflX-16*Math.cos(ang2-0.35),py-16*Math.sin(ang2-0.35));
+    ctx.lineTo(reflX-16*Math.cos(ang2+0.35),py-16*Math.sin(ang2+0.35));
+    ctx.closePath(); ctx.fillStyle='#69f0ae'; ctx.fill();
+
+    // angle labels
+    const incAngle = Math.abs(Math.atan2(canvas.height/2-py, midX-px)*180/Math.PI - 90).toFixed(0);
+    ctx.font='bold 13px Cairo'; ctx.fillStyle='#ffd600'; ctx.textAlign='right';
+    ctx.fillText('زاوية السقوط: '+incAngle+'°', midX-10,canvas.height/2-20);
+    ctx.fillStyle='#69f0ae'; ctx.textAlign='left';
+    ctx.fillText('زاوية الانعكاس: '+incAngle+'°', midX+10,canvas.height/2-20);
+
+    // source dot
+    ctx.beginPath(); ctx.arc(px,py,7,0,Math.PI*2);
+    ctx.fillStyle='#ffd600'; ctx.fill();
+    ctx.font='11px Cairo'; ctx.fillStyle='#ffd600'; ctx.textAlign='center';
+    ctx.fillText('المصدر',px, py-14);
+  }
+
+  draw(150,80);
+  canvas.addEventListener('mousemove',e=>{
+    const r=canvas.getBoundingClientRect();
+    mx=(e.clientX-r.left)*(canvas.width/r.width);
+    my=(e.clientY-r.top)*(canvas.height/r.height);
+    if(mx < canvas.width/2-10) draw(mx,my);
+  });
+  canvas.addEventListener('touchmove',e=>{
+    e.preventDefault();
+    const r=canvas.getBoundingClientRect();
+    const tx=(e.touches[0].clientX-r.left)*(canvas.width/r.width);
+    const ty=(e.touches[0].clientY-r.top)*(canvas.height/r.height);
+    if(tx < canvas.width/2-10) draw(tx,ty);
+  },{passive:false});
+})();
+
+// ============ DRAG & DROP: Classify Light Sources ============
+(function(){
+  let dragging = null;
+
+  document.querySelectorAll('.drag-item').forEach(item=>{
+    item.addEventListener('dragstart',e=>{
+      dragging=item;
+      setTimeout(()=>item.style.opacity='0.5',0);
+    });
+    item.addEventListener('dragend',()=>{
+      item.style.opacity='1';
+    });
+  });
+
+  document.querySelectorAll('.drop-target').forEach(zone=>{
+    zone.addEventListener('dragover',e=>{e.preventDefault();zone.classList.add('over');});
+    zone.addEventListener('dragleave',()=>zone.classList.remove('over'));
+    zone.addEventListener('drop',e=>{
+      e.preventDefault(); zone.classList.remove('over');
+      if(!dragging) return;
+      const correct = dragging.dataset.answer;
+      const zoneId = zone.dataset.zone;
+      const clone = dragging.cloneNode(true);
+      clone.removeAttribute('draggable');
+      clone.style.cursor='default';
+      if(correct===zoneId){ clone.style.background='#2e7d32'; zone.appendChild(clone); dragging.remove(); }
+      else { clone.style.background='#c62828'; zone.appendChild(clone); setTimeout(()=>clone.remove(),800); }
+      dragging=null;
+      checkAllPlaced();
+    });
+  });
+
+  function checkAllPlaced(){
+    const remaining = document.querySelectorAll('#drag-zone-source .drag-item').length;
+    if(remaining===0){
+      document.getElementById('classify-feedback').innerHTML='<span style="color:var(--soft-green)">✅ ممتاز! صنّفت جميع المصادر بشكل صحيح!</span>';
+    }
+  }
+})();
+
+// ============ COLOR ORDER ACTIVITY ============
+const colors = [
+  {name:'🔴 أحمر',color:'#e53935',order:1},
+  {name:'🟠 برتقالي',color:'#fb8c00',order:2},
+  {name:'🟡 أصفر',color:'#fdd835',order:3},
+  {name:'🟢 أخضر',color:'#43a047',order:4},
+  {name:'🔵 أزرق',color:'#1e88e5',order:5},
+  {name:'🟣 نيلي',color:'#5e35b1',order:6},
+  {name:'💜 بنفسجي',color:'#8e24aa',order:7},
+];
+let selectedColors = [];
+
+function initColorBtns(){
+  const btn = document.getElementById('colorBtns');
+  btn.innerHTML='';
+  const shuffled = [...colors].sort(()=>Math.random()-0.5);
+  shuffled.forEach(c=>{
+    const b = document.createElement('button');
+    b.textContent=c.name; b.dataset.order=c.order;
+    b.style.cssText=`background:${c.color};color:#fff;border:none;border-radius:20px;padding:6px 14px;font-family:'Cairo',Arial,sans-serif;font-weight:700;cursor:pointer;font-size:0.88rem;`;
+    b.addEventListener('click',()=>{
+      if(selectedColors.includes(c.order)) return;
+      selectedColors.push(c.order);
+      const chip=document.createElement('span');
+      chip.textContent=c.name;
+      chip.style.cssText=`background:${c.color};color:#fff;border-radius:20px;padding:4px 12px;font-weight:700;font-size:0.85rem;`;
+      document.getElementById('colorSelected').appendChild(chip);
+      b.style.opacity='0.4'; b.disabled=true;
+    });
+    btn.appendChild(b);
+  });
+  selectedColors=[];
+  document.getElementById('colorSelected').innerHTML='';
+  document.getElementById('colorFeedback').innerHTML='';
+}
+
+function checkColorOrder(){
+  if(selectedColors.length<7){document.getElementById('colorFeedback').innerHTML='<span style="color:#e65100">⚠️ يرجى اختيار جميع الألوان</span>';return;}
+  const correct=[1,2,3,4,5,6,7];
+  const ok = selectedColors.every((v,i)=>v===correct[i]);
+  document.getElementById('colorFeedback').innerHTML = ok
+    ? '<span style="color:var(--soft-green)">✅ رائع! الترتيب صحيح تماماً! الأحمر له أطول موجة، والبنفسجي أقصرها.</span>'
+    : '<span style="color:#e53935">❌ الترتيب غير صحيح. تذكر: الأحمر أولاً ثم البنفسجي أخيراً. حاول مجدداً!</span>';
+}
+function resetColorOrder(){ initColorBtns(); }
+initColorBtns();
+
+// ============ EYE MATCHING ACTIVITY ============
+const eyeParts = [
+  {part:'القرنية', func:'تحمي العين وتكسر الضوء الداخل إليها'},
+  {part:'الحدقة', func:'تتحكم في كمية الضوء الداخلة للعين'},
+  {part:'العدسة', func:'تركّز الضوء على الشبكية'},
+  {part:'الشبكية', func:'تستقبل الصورة وتحوّلها لإشارات عصبية'},
+  {part:'العصب البصري', func:'ينقل الإشارات الكهربائية إلى الدماغ'},
+];
+
+let selectedPart = null;
+let matchedPairs = {};
+
+function initMatching(){
+  matchedPairs={};selectedPart=null;
+  const partsCol=document.getElementById('partsCol');
+  const funcCol=document.getElementById('funcCol');
+  partsCol.innerHTML=''; funcCol.innerHTML='';
+  const shuffledFuncs=[...eyeParts].sort(()=>Math.random()-0.5);
+  eyeParts.forEach(ep=>{
+    const btn=document.createElement('div');
+    btn.textContent=ep.part; btn.dataset.part=ep.part;
+    btn.style.cssText='background:var(--deep-blue);color:#fff;border-radius:10px;padding:8px 14px;cursor:pointer;font-weight:700;font-size:0.88rem;text-align:center;';
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('#partsCol div').forEach(b=>b.style.outline='none');
+      selectedPart=ep.part; btn.style.outline='3px solid var(--gold)';
+    });
+    partsCol.appendChild(btn);
+  });
+  shuffledFuncs.forEach(ep=>{
+    const btn=document.createElement('div');
+    btn.textContent=ep.func; btn.dataset.func=ep.part;
+    btn.style.cssText='background:#eceff1;color:#333;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:0.85rem;border:2px solid #b0bec5;';
+    btn.addEventListener('click',()=>{
+      if(!selectedPart){alert('اختر اسم الجزء أولاً من القائمة اليسرى!');return;}
+      matchedPairs[selectedPart]=ep.part;
+      btn.style.background='#e3f2fd'; btn.style.borderColor=btn.dataset.func===selectedPart?'var(--soft-green)':'#e53935';
+      document.querySelectorAll('#partsCol div').forEach(b=>b.style.outline='none');
+      selectedPart=null;
+    });
+    funcCol.appendChild(btn);
+  });
+  document.getElementById('matchFeedback').innerHTML='';
+}
+
+function checkMatching(){
+  let correct=0;
+  Object.keys(matchedPairs).forEach(k=>{ if(matchedPairs[k]===k) correct++; });
+  document.getElementById('matchFeedback').innerHTML=
+    correct===eyeParts.length
+    ? '<span style="color:var(--soft-green)">✅ ممتاز! وصّلت جميع الأجزاء بوظائفها بشكل صحيح!</span>'
+    : `<span style="color:#e65100">⚠️ أصبت في ${correct} من ${eyeParts.length}. راجع الشرح وحاول مجدداً.</span>`;
+}
+function resetMatching(){ initMatching(); }
+initMatching();
+
+// ============ STAR RATING ============
+function rateStar(id, n){
+  document.querySelectorAll('#'+id+' .star').forEach((s,i)=>{
+    s.classList.toggle('active', i<n);
+  });
+}
+
+// ============ SUBMIT ============
+function submitWorksheet(){
+  document.getElementById('successModal').classList.add('show');
+}
+
+// ============ ASSESSMENT CARD SYSTEM ============
+const motivationalMessages = [
+  { label:'🌟 نجم متميز',   short:'نجم',    color1:'#1a237e', color2:'#283593', accent:'#ffd600',
+    msg:'أنت نجم يضيء كالضوء الذي درسناه اليوم!\nاستمر في تألقك، فكل سؤال تطرحه\nهو خطوة نحو اكتشاف جديد رائع.' },
+  { label:'🔬 عالم المستقبل', short:'عالم',  color1:'#004d40', color2:'#00695c', accent:'#69f0ae',
+    msg:'عقلك الفضولي هو أعظم أداة علمية!\nكل عالم بدأ بطالب مثلك يحب\nالاستكشاف والتساؤل — فلا تتوقف!' },
+  { label:'🌈 إبداع لا حدود له', short:'مبدع', color1:'#4a148c', color2:'#6a1b9a', accent:'#e040fb',
+    msg:'مثلما ينكسر الضوء ليكشف ألواناً جميلة،\nتنكسر التحديات لتكشف قدراتك\nالمبدعة المخفية — استمر وتألق!' },
+  { label:'💪 عزيمة وإصرار',  short:'مثابر', color1:'#b71c1c', color2:'#c62828', accent:'#ff8a80',
+    msg:'الإصرار هو سر النجاح الحقيقي.\nكل محاولة تبذلها تقربك أكثر\nمن الفهم العميق — أنت على الطريق الصحيح!' },
+  { label:'👁️ نظرة ثاقبة',   short:'ذكي',   color1:'#0d47a1', color2:'#1565c0', accent:'#82b1ff',
+    msg:'عينك ترى الجمال في كل مكان،\nوعقلك يرى ما وراء الأشياء.\nهذا هو العلم الحقيقي — أنت تعيشه!' },
+];
+
+let selectedMsgIdx = 0;
+let cardImageCache = null;
+
+// Build message selector buttons
+(function buildSelector(){
+  const sel = document.getElementById('msgSelector');
+  motivationalMessages.forEach((m,i)=>{
+    const btn = document.createElement('button');
+    btn.textContent = m.label;
+    btn.dataset.idx = i;
+    btn.style.cssText = `background:${m.color1};color:#fff;border:3px solid ${i===0?m.accent:'transparent'};
+      border-radius:24px;padding:7px 16px;font-family:'Cairo',Arial,sans-serif;font-size:0.85rem;
+      font-weight:700;cursor:pointer;transition:all 0.18s;`;
+    btn.addEventListener('click',()=>{
+      selectedMsgIdx = i;
+      document.querySelectorAll('#msgSelector button').forEach((b,j)=>{
+        b.style.border = `3px solid ${j===i ? motivationalMessages[j].accent : 'transparent'}`;
+        b.style.transform = j===i ? 'scale(1.08)' : 'scale(1)';
+      });
+      liveCardPreview();
+    });
+    if(i===0){ btn.style.transform='scale(1.08)'; }
+    sel.appendChild(btn);
+  });
+  setTimeout(liveCardPreview, 200);
+})();
+
+// Wrap Arabic text in canvas
+function wrapText(ctx, text, x, y, maxWidth, lineHeight, align='center'){
+  const lines = text.split('\n');
+  lines.forEach((line, li)=>{
+    ctx.textAlign = align;
+    ctx.fillText(line, x, y + li * lineHeight);
+  });
+}
+
+// Draw stars on canvas
+function drawStars(ctx, cx, cy, count, size, filled, filledColor, emptyColor){
+  const totalW = count * size * 2.4;
+  let sx = cx - totalW/2 + size;
+  for(let i=0;i<count;i++){
+    ctx.save();
+    ctx.translate(sx + i*size*2.4, cy);
+    ctx.beginPath();
+    for(let p=0;p<5;p++){
+      const outerA = (p*72-90)*Math.PI/180;
+      const innerA = (p*72-90+36)*Math.PI/180;
+      if(p===0) ctx.moveTo(Math.cos(outerA)*size, Math.sin(outerA)*size);
+      else ctx.lineTo(Math.cos(outerA)*size, Math.sin(outerA)*size);
+      ctx.lineTo(Math.cos(innerA)*size*0.42, Math.sin(innerA)*size*0.42);
+    }
+    ctx.closePath();
+    ctx.fillStyle = i < filled ? filledColor : emptyColor;
+    ctx.fill();
+    ctx.restore();
+  }
+}
+
+// Main card draw function
+function drawCard(name, cls, score, date, msgIdx){
+  const canvas = document.getElementById('cardCanvas');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  const m = motivationalMessages[msgIdx];
+
+  ctx.clearRect(0,0,W,H);
+
+  // === BACKGROUND GRADIENT ===
+  const bg = ctx.createLinearGradient(0,0,W,H);
+  bg.addColorStop(0, m.color1);
+  bg.addColorStop(1, m.color2);
+  ctx.fillStyle = bg;
+  ctx.roundRect(0,0,W,H,28);
+  ctx.fill();
+
+  // === DECORATIVE CIRCLES ===
+  ctx.globalAlpha=0.07;
+  ctx.fillStyle='#fff';
+  ctx.beginPath(); ctx.arc(W-80,80,160,0,Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.arc(80,H-80,120,0,Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.arc(W/2,H+60,200,0,Math.PI*2); ctx.fill();
+  ctx.globalAlpha=1;
+
+  // === LIGHT RAYS DECORATION ===
+  ctx.save();
+  ctx.globalAlpha=0.06;
+  ctx.strokeStyle='#fff';
+  ctx.lineWidth=2;
+  const rayOriginX=60, rayOriginY=60;
+  for(let a=0;a<360;a+=22){
+    const rad=a*Math.PI/180;
+    ctx.beginPath();
+    ctx.moveTo(rayOriginX+Math.cos(rad)*20, rayOriginY+Math.sin(rad)*20);
+    ctx.lineTo(rayOriginX+Math.cos(rad)*300, rayOriginY+Math.sin(rad)*300);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  // === TOP ACCENT BAR ===
+  const barGrad = ctx.createLinearGradient(0,0,W,0);
+  barGrad.addColorStop(0, m.accent+'00');
+  barGrad.addColorStop(0.3, m.accent);
+  barGrad.addColorStop(0.7, m.accent);
+  barGrad.addColorStop(1, m.accent+'00');
+  ctx.fillStyle = barGrad;
+  ctx.fillRect(0,0,W,7);
+
+  // === SCHOOL LOGO ===
+  const logoImg = new Image();
+  logoImg.crossOrigin='anonymous';
+  logoImg.onload = ()=>{
+    // Draw logo circle
+    ctx.save();
+    ctx.beginPath(); ctx.arc(W/2, 76, 48, 0, Math.PI*2);
+    ctx.fillStyle='rgba(255,255,255,0.12)'; ctx.fill();
+    ctx.strokeStyle=m.accent; ctx.lineWidth=3; ctx.stroke();
+    ctx.clip();
+    ctx.drawImage(logoImg, W/2-44, 32, 88, 88);
+    ctx.restore();
+    finishCard();
+  };
+  logoImg.onerror = ()=>{ finishCard(); };
+  logoImg.src='https://i.postimg.cc/26jnR4Q1/sml-byt-hspr.png';
+
+  function finishCard(){
+    // === HEADER LABELS ===
+    ctx.textAlign='center';
+    ctx.fillStyle='rgba(255,255,255,0.6)';
+    ctx.font=`500 22px Cairo, Arial`;
+    ctx.fillText('الفيزياء | الصف السابع', W/2, 148);
+
+    ctx.fillStyle=m.accent;
+    ctx.font=`900 34px Cairo, Arial`;
+    ctx.fillText('بطاقة تقييم الطالب', W/2, 188);
+
+    // === DIVIDER ===
+    const divGrad=ctx.createLinearGradient(W*0.2,0,W*0.8,0);
+    divGrad.addColorStop(0,'transparent'); divGrad.addColorStop(0.5,m.accent); divGrad.addColorStop(1,'transparent');
+    ctx.fillStyle=divGrad; ctx.fillRect(W*0.2,200,W*0.6,2);
+
+    // === STUDENT NAME ===
+    const displayName = name && name.trim() ? name.trim() : 'الطالب';
+    ctx.fillStyle='#ffffff';
+    ctx.font=`700 20px Cairo, Arial`;
+    ctx.fillText('اسم الطالب', W/2, 238);
+    ctx.font=`900 44px Cairo, Arial`;
+    ctx.fillStyle=m.accent;
+    ctx.fillText(displayName, W/2, 290);
+
+    // === INFO ROW (class + date) ===
+    const infoY = 320;
+    ctx.font=`600 18px Cairo, Arial`;
+    ctx.fillStyle='rgba(255,255,255,0.75)';
+    ctx.textAlign='right';
+    ctx.fillText(`📅 ${date||'--'}`, W/2 - 20, infoY);
+    ctx.textAlign='left';
+    ctx.fillText(`🏫 الشعبة: ${cls||'--'}`, W/2 + 20, infoY);
+
+    // === SCORE BADGE ===
+    const scoreVal = score && score.trim() ? score.trim() : '--';
+    const scoreText = scoreVal.includes('/')?scoreVal:`${scoreVal} / 20`;
+    const badgeX = W/2, badgeY = 368;
+    ctx.save();
+    ctx.shadowColor = m.accent+'88'; ctx.shadowBlur = 20;
+    ctx.fillStyle='rgba(255,255,255,0.13)';
+    ctx.beginPath(); ctx.roundRect(badgeX-120, badgeY-34, 240, 62, 31); ctx.fill();
+    ctx.strokeStyle=m.accent; ctx.lineWidth=2.5; ctx.stroke();
+    ctx.restore();
+    ctx.font=`900 30px Cairo, Arial`;
+    ctx.fillStyle=m.accent; ctx.textAlign='center';
+    ctx.fillText(`🏆 الدرجة: ${scoreText}`, W/2, badgeY+8);
+
+    // === STARS ===
+    const numStars = (()=>{
+      const parsed = parseInt(scoreVal);
+      if(isNaN(parsed)) return 3;
+      if(parsed>=18) return 5; if(parsed>=15) return 4;
+      if(parsed>=12) return 3; if(parsed>=8) return 2; return 1;
+    })();
+    drawStars(ctx, W/2, 432, 5, 18, numStars, m.accent, 'rgba(255,255,255,0.2)');
+
+    // === MOTIVATIONAL MESSAGE ===
+    ctx.font=`600 19px Cairo, Arial`;
+    ctx.fillStyle='rgba(255,255,255,0.92)';
+    ctx.textAlign='center';
+    wrapText(ctx, m.msg, W/2, 468, W-80, 28);
+
+    // === TEACHER SIGNATURE ===
+    ctx.font=`500 15px Cairo, Arial`;
+    ctx.fillStyle='rgba(255,255,255,0.45)';
+    ctx.textAlign='center';
+    ctx.fillText('أ. منى مصطفى | مادة الفيزياء', W/2, H-22);
+
+    // === BOTTOM ACCENT ===
+    ctx.fillStyle=barGrad;
+    ctx.fillRect(0,H-6,W,6);
+  }
+}
+
+function liveCardPreview(){
+  const name  = (document.getElementById('studentName')||{}).value||'';
+  const cls   = (document.getElementById('studentClass')||{}).value||'';
+  const score = (document.getElementById('teacherScore')||{}).value||'';
+  const date  = (document.getElementById('dateField')||{}).value||'';
+  drawCard(name, cls, score, date, selectedMsgIdx);
+}
+
+function downloadCard(){
+  const name  = (document.getElementById('studentName')||{}).value||'الطالب';
+  const cls   = (document.getElementById('studentClass')||{}).value||'';
+  const score = (document.getElementById('teacherScore')||{}).value||'';
+  const date  = (document.getElementById('dateField')||{}).value||'';
+  drawCard(name, cls, score, date, selectedMsgIdx);
+  setTimeout(()=>{
+    const canvas = document.getElementById('cardCanvas');
+    const link = document.createElement('a');
+    const safeName = name.trim().replace(/\s+/g,'_') || 'الطالب';
+    link.download = `بطاقة_تقييم_${safeName}.png`;
+    link.href = canvas.toDataURL('image/png', 1.0);
+    link.click();
+  }, 300);
+}
+
+// Initial preview
+setTimeout(liveCardPreview, 400);
+</script>
+</body>
+</html>
